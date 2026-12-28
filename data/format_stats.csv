@@ -1,0 +1,7 @@
+player,format,matches,innings,not_outs,runs,highest,average,strike_rate,centuries,fifties,fours,sixes,catches,wickets
+Sachin Tendulkar,Test,200,329,33,15921,248*,53.78,54.09,51,68,2058,69,115,46
+Sachin Tendulkar,ODI,463,452,41,18426,200*,44.83,86.24,49,96,2016,195,140,154
+Sachin Tendulkar,T20I,1,1,0,10,10,10.0,83.33,0,0,2,0,1,1
+Virat Kohli,Test,123,210,13,9230,254*,46.85,55.58,30,31,1027,30,121,0
+Virat Kohli,ODI,325,312,49,15449,183,58.74,94.78,57,80,1440,188,173,5
+Virat Kohli,T20I,125,117,31,4188,122*,48.7,137.04,1,38,369,124,54,4

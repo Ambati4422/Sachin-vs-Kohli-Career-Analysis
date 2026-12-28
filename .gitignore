@@ -1,0 +1,14 @@
+# Python / notebooks
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# Local databases and temp files
+*.db
+*.sqlite
+.DS_Store
+Thumbs.db
+
+# Secrets / environment
+.env
+*.env
